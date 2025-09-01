@@ -1,0 +1,48 @@
+
+
+
+.form{
+    background-image:linear-gradient(to bottom,violet,white,white,white,white,violet,blueviolet);
+    width:400px;
+    height:500px;
+    text-align: center;
+    justify-content: center;
+    margin-left:35%;
+    margin-top:70px;
+    border-radius:5%;
+    border:3px solid  whitesmoke;
+    
+}
+h1{
+    color:BLUE;
+}
+#email{
+    color:black;
+}
+#emai{
+    color:black;
+      width:240px;
+    height:25px;
+}
+#passw{
+    color: black;
+}
+#pass{
+    color:black;
+      width:240px;
+    height:25px;
+}
+#confi{
+    color: black;
+}
+#conf{
+    width:240px;
+    height:25px;
+    color:black;
+}
+#submi{
+    background-color:blue;
+    color: aliceblue;
+    width:100px;
+    height:30px;
+}

@@ -1,0 +1,70 @@
+.nav{
+
+    position: fixed;
+    display: flex;
+    background-color: black;
+    opacity:0.8;
+    width:100%;
+    z-index:2;
+
+
+
+}
+.logo{
+    background-color:transparent;
+    color:aliceblue;
+    font-size:40px;
+    font-weight: bolder;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding-left:10px;
+}
+.con{
+    margin-left:100px;
+    display: flex;
+
+    
+    
+}
+a{
+   padding-left: 45px;
+   padding-top:10px;
+   color: aliceblue;
+   background-color:transparent;
+
+}
+.con a { 
+
+    margin-top:10px; 
+    color:black;
+    list-style:none;
+    text-decoration: none;
+    color: aliceblue;
+
+}
+@keyframes show{
+    from{transform: scale(0);
+    }
+    to{transform: scale(100%);
+    }
+}
+.addtocart{
+display:flex;
+margin-left:90%;
+margin-top:5px;
+position: absolute;
+
+}
+.addcount{
+    color:white;
+    margin-top:2px;
+    border:solid 1px black;
+    background-color:red;
+    border-radius:50%;
+    width:18px;
+height:18px;}
+#addto{
+    color: white;
+    margin-top:5PX;
+
+    
+}

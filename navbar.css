@@ -1,0 +1,86 @@
+
+*{
+    margin: 0px;
+    padding:0px;
+    
+}.hero{
+    height:600px;
+    background:url('../assets/image4.jpeg');
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size: cover;  
+    box-shadow:0 0 30px black;
+
+}
+
+.cont{
+    text-align: center;
+    position:absolute;
+    margin-top:300px;
+    background-color:BLACK;
+    width: 60%;
+    margin-left:290px;
+    opacity:0.8;
+    color:white;
+    font-size:30px;
+    animation-name:show;
+    animation-duration:9s;
+    animation-delay:0.9s;
+
+      
+}
+
+.order{
+    width:150px;
+    height:40px;
+    background:linear-gradient(to right,orangered,orange,red);
+    color:blak;
+ 
+}   
+.order:hover{
+    box-shadow:0 0  10px yellow, 0 0 20px yellow;
+    font-size:20px;
+    font-weight:bolder;
+    color:greenyellow;
+}
+.log{
+    color: aliceblue;
+    margin-left:250px;
+    margin-top:10px;
+    width:60px;
+}
+.log #login{
+    margin-left:45px;
+    width:50px;
+
+}
+#logingg{
+    padding-right:10px;
+}
+.search{
+    position: absolute;
+    color: aliceblue;
+    margin-top:210px;
+    margin-left:400px;
+display: flex;
+    width:700px;
+    height:30px;
+
+    
+    
+}
+#input{
+    border-radius:10px;
+    width:500PX;
+    
+}
+#input:hover{
+box-shadow:0 0 30px RED;
+}
+#button{
+    width:50px;
+    background-color: blue;
+    color: aliceblue;
+    border-radius:10px;
+    border:solid 2px yellow;
+}
